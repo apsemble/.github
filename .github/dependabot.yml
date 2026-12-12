@@ -1,0 +1,26 @@
+version: 2
+updates:
+  # Keeps the GitHub Actions in .github/workflows up to date. They are pinned to commit SHAs.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: ci
+
+  # Opens a pull request for each new release of @sanctuary-ds/tokens so CI verifies palette changes.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-name: '@sanctuary-ds/tokens'
+    cooldown:
+      default-days: 2
+    commit-message:
+      prefix: chore(deps)
