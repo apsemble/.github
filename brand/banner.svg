@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img">
+  <title>APsemble: Modular software systems for real businesses. Created by Anthony Portugal.</title>
+  <style>
+    .title { font: 700 50px 'Hanken Grotesk', Inter, system-ui, sans-serif; fill: #eee7d9; letter-spacing: -0.5px; }
+    .title-muted { font-weight: 400; fill: #bdb7a9; }
+    .line { font: 500 19px 'JetBrains Mono', 'Cascadia Code', ui-monospace, monospace; fill: #9bc1fb; opacity: 0; clip-path: inset(0 100% 0 0); animation: type 16s steps(48, end) infinite; }
+    .credit { font: 500 14px 'Hanken Grotesk', Inter, system-ui, sans-serif; fill: #bdb7a9; }
+    .pulse { animation: breathe 6s ease-in-out infinite; transform-origin: 128px 128px; }
+    @keyframes type {
+      0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+      10% { clip-path: inset(0 0 0 0); }
+      20% { opacity: 1; clip-path: inset(0 0 0 0); }
+      25% { opacity: 0; clip-path: inset(0 0 0 0); }
+      100% { opacity: 0; clip-path: inset(0 100% 0 0); }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .line { animation: none; }
+      .line { clip-path: none; }
+      .first { opacity: 1; }
+    }
+  </style>
+  <rect width="800" height="240" rx="18" fill="#0f1217"/>
+  <rect x="0.5" y="0.5" width="799" height="239" rx="17.5" fill="none" stroke="#393d46"/>
+  <g transform="translate(29 24) scale(0.75)"><g class="pulse">
+  <path d="M44 120 L44 56 A12 12 0 0 1 56 44 L120 44 L120 66 L66 66 L66 120 Z" fill="#dbbd58"/>
+  <path d="M212 136 L212 200 A12 12 0 0 1 200 212 L136 212 L136 190 L190 190 L190 136 Z" fill="#eee7d9"/>
+  <rect x="190" y="44" width="22" height="22" rx="4" fill="#1d2026"/>
+  <rect x="44" y="190" width="22" height="22" rx="4" fill="#1d2026"/>
+  <path fill-rule="evenodd" d="M80 164 L96 92 L110 92 L126 164 L112 164 L109 149 L97 149 L94 164 Z M99 137 L107 137 L103 111 Z" fill="#eee7d9"/>
+  <path fill-rule="evenodd" d="M135 92 L155 92 A21 21 0 0 1 155 134 L149 134 L149 164 L135 164 Z M149 104 L149 122 L155 122 A9 9 0 0 0 155 104 Z" fill="#eee7d9"/>
+  </g></g>
+  <text class="title" x="248" y="102">AP<tspan class="title-muted">semble</tspan></text>
+  <g>
+    <text class="line first" x="250" y="144" style="animation-delay:0s">Modular software systems for real businesses.</text>
+    <text class="line" x="250" y="144" style="animation-delay:4s">Starting with StockHub for sales &amp; inventory.</text>
+    <text class="line" x="250" y="144" style="animation-delay:8s">Built on Sanctuary tokens and clean geometry.</text>
+    <text class="line" x="250" y="144" style="animation-delay:12s">One shared architecture, adaptable to any theme.</text>
+  </g>
+  <text class="credit" x="250" y="204">Created by Anthony Portugal</text>
+</svg>

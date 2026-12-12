@@ -1,0 +1,37 @@
+{
+  "name": "apsemble-github",
+  "private": true,
+  "description": "Organization-wide files for APsemble, and the generator of its mark.",
+  "license": "MIT",
+  "author": {
+    "name": "Anthony Portugal",
+    "url": "https://anthonyportugal.github.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apsemble/.github.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apsemble/.github/issues"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^26.0.0",
+      "onFail": "download"
+    }
+  },
+  "scripts": {
+    "generate": "node brand/generate.ts",
+    "check": "node brand/generate.ts --check",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@sanctuary-ds/tokens": "0.5.0",
+    "@types/node": "26.6.6",
+    "typescript": "7.0.2"
+  }
+}
