@@ -30,3 +30,7 @@ pnpm run generate
 rsvg-convert -w 1024 -h 1024 brand/apsemble-mark.svg -o brand/apsemble-mark.png
 rsvg-convert -w 512 -h 512 brand/apsemble-mark-transparent.svg -o brand/apsemble-mark-transparent.png
 ```
+
+## Trademark notice
+
+The repository's generator scripts and workflows are licensed under the [MIT License](../LICENSE). The **APsemble** name, wordmark, and logo marks remain the brand identity of APsemble and Anthony Portugal.

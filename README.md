@@ -19,3 +19,7 @@ pnpm run typecheck
 pnpm test
 pnpm run check
 ```
+
+## License
+
+Code and workflows in this repository are licensed under [MIT](LICENSE). See [`brand/README.md`](brand/README.md) for the brand and trademark notice.
